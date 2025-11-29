@@ -2,7 +2,12 @@
 
 body {
   background-color: #f9fafb;
-  color: #374151;
+  color: #4e81d3;
+   background-image: url('https://i.pinimg.com/736x/29/ea/09/29ea092e52715830b0a846349634868e.jpg'); /* put the image in /public */
+  background-size: cover;       /* make it fill the screen */
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: 
 }
 
 /* :root {
